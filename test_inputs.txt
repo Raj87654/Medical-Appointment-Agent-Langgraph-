@@ -1,0 +1,5 @@
+I want a cardiologist
+Is he available tomorrow?
+Book the 10:30 slot
+CONFIRM
+quit
